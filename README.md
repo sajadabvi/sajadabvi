@@ -1,8 +1,8 @@
 # Sajad Abavisani
 
-**Causal AI Researcher** · Ph.D. in Electrical and Computer Engineering, Georgia Institute of Technology (2026)
+Causal AI Researcher · Ph.D. in Electrical and Computer Engineering, Georgia Institute of Technology (2026)
 
-I develop methods for recovering causal structure from time series that are noisy and sampled more slowly than the processes that generate them, and I apply them to brain imaging, including fMRI from 311 people with and without schizophrenia. This work has led to papers at NeurIPS 2026 and ICLR 2023 (oral). I also build LLM systems that run on local hardware.
+I develop methods for recovering causal structure from time series that are noisy and sampled more slowly than the processes that generate them, and I apply them to brain imaging, including fMRI from 311 people with and without schizophrenia. This work has led to papers at NeurIPS 2026 and ICLR 2023 (oral). I also build LLM agents that run on my own server, including a daily portfolio-research pipeline.
 
 I am looking for Research Scientist, Applied Scientist, and Quantitative Researcher roles. U.S. permanent resident; no visa sponsorship required.
 
